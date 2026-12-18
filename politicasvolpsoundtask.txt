@@ -1,39 +1,53 @@
-Política de Privacidad de VolpSound
-Fecha de última actualización: 27 de enero de 2026
+# VolpSound Privacy Policy
+**Last updated:** December 17, 2026
 
-En VolpSound, valoramos y respetamos la privacidad de nuestros usuarios. Esta política describe cómo se maneja la información en nuestra aplicación móvil.
+At **VolpSound**, we respect and protect your privacy. This Privacy Policy describes how information is handled in the **VolpSound** mobile application (`com.volpcs.volptasksapp`).
 
-1. Recopilación de Información
-VolpSound es una aplicación de gestión de hábitos y tareas que prioriza la privacidad del usuario.
+## 1. App Purpose and Local-Only Storage
+VolpSound is a functional audio player featuring an acoustic notch filter, color noises, and dark ambient visuals designed for focus, relaxation, and rest.
 
-Datos del Usuario: Toda la información que ingresas (hábitos, tareas, registros) se almacena de forma local en tu dispositivo mediante una base de datos SQLite. Nosotros no tenemos acceso a estos datos ni los almacenamos en servidores externos.
+* **100% Local Data:** Your frequency presets, timers, audio settings, and personal session logs are stored **exclusively locally** on your device using an internal SQLite (Room) database and `SharedPreferences`.
+* **No External Developer Servers:** VolpSound does not operate external backend servers and does not upload, sell, or share your personal presets or session history.
+* **Exported Files (WAV / PDF):** When you choose to export a WAV audio file or a personal PDF session summary, the file is generated and stored locally on your device under your control.
 
-Archivos de Audio: Si utilizas funciones de sonido, el acceso a los archivos se gestiona localmente en el dispositivo.
+## 2. Microphone Usage (`RECORD_AUDIO`)
+Microphone permission is **optional** and is only requested if you activate **Live Ambient Mode** while the app is in the foreground:
+* Audio captured by the microphone is processed **strictly in real-time device memory (RAM)** to apply the acoustic notch filter to ambient sound.
+* **Zero recording and zero transmission:** Microphone audio is **never** recorded, never saved to storage, and never sent to any server.
 
-2. Proveedores de Servicios (Publicidad)
-Para mantener la aplicación gratuita, utilizamos Google AdMob para mostrar anuncios. AdMob puede recopilar y utilizar ciertos datos para mostrar anuncios relevantes:
+## 3. Advertising and Trackers
+* **No Third-Party Ads:** VolpSound **does not display third-party advertisements** and **does not include** Google AdMob or use the Android Advertising ID (`AD_ID`).
 
-Identificadores de publicidad de Android: Utilizados para personalizar anuncios y medir su rendimiento.
+## 4. Google Services and In-App Purchases
+For core Android platform features, the app integrates official Google Play libraries:
+* **Google Play Billing:** Optional in-app purchases or subscriptions (`volpsound_01`) are processed securely through Google Play. VolpSound never collects or stores credit card or payment details.
+* **Google Play In-App Review:** Enables native Play Store rating prompts.
+* **Google Sign-In (if enabled):** Handled through Google Play Services; VolpSound does not store passwords or send account credentials to any developer server.
+* **External Links:** If you tap optional links to YouTube, Apple Music, or the official VolpSound website, those external services are governed by their own privacy policies.
 
-Cookies y datos de uso: Google puede utilizar tecnologías para recopilar información sobre cómo interactúas con los anuncios.
+You can review Google's Privacy Policy here: https://policies.google.com/privacy
 
-Puedes consultar la política de Google aquí: Políticas de Privacidad y Términos de Google.
+## 5. Device Permissions
+Depending on the features you use, the app may request:
+* **Microphone (`RECORD_AUDIO`):** Optional, strictly for real-time RAM processing in Live Ambient Mode.
+* **Notifications (`POST_NOTIFICATIONS`):** To display media playback controls and local reminders.
+* **Foreground Media Service (`FOREGROUND_SERVICE_MEDIA_PLAYBACK`) & `WAKE_LOCK`:** To keep audio playback stable with the screen turned off.
+* **Internet & Network State (`INTERNET`, `ACCESS_NETWORK_STATE`):** Used strictly for Google Play Billing verification, In-App Review, optional Google Sign-In, and user-initiated external links.
 
-3. Permisos del Dispositivo
-Para el correcto funcionamiento, la app puede solicitar:
+## 6. Data Deletion and Security
+Because your data is stored locally on your device:
+* **In-App Deletion:** You can permanently delete all session logs at any time using the **"Clear History"** button inside the History screen.
+* **Complete Removal:** Uninstalling the app or clearing app storage in Android settings permanently deletes all local SQLite records and preferences. We do not keep backups and cannot recover deleted data.
 
-Almacenamiento: Para guardar tu base de datos local.
+## 7. Children's Privacy
+VolpSound is not directed to children under 13 and does not knowingly collect personal information from children.
 
-Internet: Para cargar los anuncios de AdMob.
+## 8. Non-Medical Notice
+VolpSound provides functional audio and ambient visuals strictly for relaxation, focus, and sound masking. It is not a medical device and does not replace professional medical or audiological care.
 
-4. Seguridad de los Datos
-Dado que tus datos se guardan localmente en tu teléfono, la seguridad de los mismos depende de la seguridad de tu dispositivo. Si desinstalas la aplicación o borras los datos de la misma, toda la información guardada en SQLite se eliminará permanentemente. Nosotros no podemos recuperar esos datos por ti.
+## 9. Changes to This Policy
+We may update this Privacy Policy as app features evolve. The date at the top indicates the latest effective version.
 
-5. Privacidad de los Niños
-Nuestra aplicación no está dirigida a niños menores de 13 años. No recopilamos conscientemente información de identificación personal de niños.
-
-6. Cambios en esta Política
-Podemos actualizar nuestra Política de Privacidad de vez en cuando. Te recomendamos revisar esta página periódicamente para ver cualquier cambio.
-
-7. Contacto
-Si tienes preguntas sobre esta Política de Privacidad, puedes contactarnos en: Correo electrónico: plvaldiviesoo@gmail.com
+## 10. Contact
+If you have any questions about this Privacy Policy, please contact us at:  
+**Email:** plvaldiviesoo@gmail.com
